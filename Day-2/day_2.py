@@ -1,4 +1,3 @@
-# Load th input_example.txt
 with open('input.txt', 'r') as file:
     program = file.read()
 
@@ -18,10 +17,7 @@ for i in range(len(program)):
         step_count = puzzle_map[program[i + 1]] - puzzle_map[program[i]]
         if step_count <= 0:
             step_count += 6
-        print(step_count)
         solution_A += step_count
 
 
-if __name__ == "__main__":
-    # Part A
-    print(f"Part A: {solution_A}")
+print(f"Part A: {solution_A}")
